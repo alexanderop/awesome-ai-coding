@@ -34,6 +34,7 @@
 - 📝 [10 Things Developers Want from their Agentic IDEs in 2025](https://redmonk.com/kholterhoff/2025/12/22/10-things-developers-want-from-their-agentic-ides-in-2025/) - Industry analysis on developer expectations from autocomplete to delegating entire workflows.
 - 📝 [A Year Of Vibes](https://lucumr.pocoo.org/2025/12/22/a-year-of-vibes/) - Armin Ronacher reflects on his AI coding journey, now preferring the role of engineering lead to a virtual programmer intern.
 - 📝 [Agentic Coding Recommendations](https://lucumr.pocoo.org/2025/6/12/agentic-coding/) - Armin Ronacher shares his Claude Code workflow including model selection and hands-off agentic coding tips.
+- 🛠️ [agenttrace](https://github.com/luoyuctl/agenttrace) - Local TUI for inspecting AI coding agent cost, tokens, latency, and failures.
 - 📺 [AI Engineer](https://www.youtube.com/@aiDotEngineer) - Conference talks and masterclasses from AI Engineer Summit, covering AI SDK, code agents, and practical AI engineering.
 - 📝 [AI Is Forcing Us To Write Good Code](https://bits.logic.inc/p/ai-is-forcing-us-to-write-good-code) - Explains how AI coding agents require robust development practices like 100% test coverage and strong typing to function effectively.
 - 📝 [Background Coding Agents: Context Engineering (Part 2)](https://engineering.atspotify.com/2025/11/context-engineering-background-coding-agents-part-2) - Explores how Spotify engineers effective prompts and tool configurations to make AI coding agents reliably produce mergeable pull requests.
