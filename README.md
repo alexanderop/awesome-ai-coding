@@ -20,6 +20,7 @@
 
 ## Cursor
 
+- 📝 [AI Coding Tools Guide: Cursor Alternatives](https://ai-coding-tools-guide.vercel.app/cursor-alternatives/) - Workflow-based comparison of Cursor alternatives including Windsurf, Claude Code, Cline, GitHub Copilot, Trae, Aider, Continue, and MCP-enabled setups.
 - 🎬 [AI Vibe Coding Tutorial and Workflow](https://www.youtube.com/watch?v=YWwS911iLhg) - ByteGrad's comprehensive tutorial covering PRD, Cursor Rules, and MCP integration for AI-powered development.
 - 🎬 [Cursor Vibe Coding Tutorial for Complete Beginners](https://www.youtube.com/watch?v=cursor-vibe-coding) - Tech with Tim's beginner-friendly tutorial covering Cursor setup, prompting, and MCP servers.
 
